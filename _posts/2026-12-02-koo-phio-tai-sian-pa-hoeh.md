@@ -1,0 +1,16 @@
+---
+layout: post
+title:  "Kó͘-phiò Tāi-sian Pá-hoeh"
+tags: [jîn-bu̍t, tâu-chu, kó͘-phiò, Warren Buffett]
+---
+# Kó͘-phiò Tāi-sian Pá-hoeh
+Kin-á-ji̍t beh lâi siāu-kài 1 ê jîn-bu̍t. I sī sè-kài ū miâ tōa hó-gia̍h-lâng, jî-chhiáⁿ kan-na khò kó͘-phiò bé-bē tio̍h piàn-chò sè-kài tē-it-miâ ū-chîⁿ-lâng. I tio̍h sī kó͘-phiò tāi-sian O͘-lián Pa-hoeh (Warren Buffett). Tāi-ke khó-lêng kan-na chai-iáⁿ i ū-kàu hó-gia̍h, soah bô chheng-chhó i sī án-chóaⁿ piàn-chò chiah-ní ū-chîⁿ. 
+
+Pa-hoeh chhut-sin tī-teh Bí-kok ê O͘-má-hà (Omaha), chit-ê sió siâⁿ-chhī bô teh sai-hōaⁿ, mā m̄ sī teh tang-hōaⁿ, sī tī-teh Bí-kok tiong-sim ê Nē-buh-lá-su̍h-khah (Nebraska). Nā-sī beh kóng i chū chhut-sì tio̍h iâⁿ-lâng-ê só͘-chāi, he tio̍h sī in lāu-pē sī kó͘-phiò kau-e̍k-oân. M̄-koh in pá-pah teh 1930 nî-tāi, in-ūi chhìn-chhī (The Great Depression) bô thâu-lō͘. Pa-hoeh sè-hàn ê sî-chūn tio̍h tùi sò͘-jī hèng-chhù-chhù, tī teh lāu-pē ê chu-pâng tha̍k chi̍t-kóa siong-gia̍p ê chheh, chhin-chhiūⁿ sī "Thàn-chîⁿ ê 100 chióng Pō͘-sò͘" téng-téng. Koh khí sàng pò-chóa thàn lân-san--ê chó seng-lí, phí-lūn-kóng kā chîⁿ sa khì tiàm--nih bé kè-siàu khah sio̍k ê khò͘-lah, chiah ka kōaⁿ khì pa̍t-ūi khí-kè lâi bē. I koh ē khì khioh lâng tàn-tiāu--ê khò͘-lah kan-á-kòa lâi pí-kàu tó-chi̍t-khóaⁿ ê khò͘-lah siau-lō͘ khah hó. Lâng kiò-sī i ài siu-chi̍p kan-á-kòa, khêng-si̍t chiâⁿ gâu chò seng-lí. 
+
+Tōa-hàn liáu-āu, goân-té i siūⁿ-beh sin-chhéng Ha-pu̍t Siong-ha̍k-īⁿ (Harvard Business School), khó-sioh bô hō͘ i chhéng--tio̍h. Āu--lâi i hoat-kiàn i chiâⁿ kah-ì ê chok-chiá ū teh Ko͘-lún-pí-a Tāi-ha̍k (Columbia University) kà-chheh, tio̍h siá-phoe kóng: 
+"Góa chiâⁿ kah-ì lí siá ê chheh, mā chin khim-pōe lí tī teh kó͘-phiò tâu-chu ê chú-tiuⁿ. Goân-pún kiò-sī lí í-keng kòe-óng--ah, siūⁿ bē káu lí koh oa̍h teh…"
+
+Chiū án-ne ji̍p-khì tòe--tio̍h kè-ta̍t tâu-chu (value investing) tāi-su Ku-la-hàm (Benjamin Graham) lâi ha̍k-si̍p. Pa-hoeh tāi-ha̍k chhut-gia̍p liáu-āu ū chi̍t-chām-á khut teh chhù--nih chia̍h-pá êng-êng. Ū chi̍t-táu hām chhin-chiâⁿ gō͘-cha̍p khai-káng, kóng sin-khu-piⁿ ū chi̍t-kóa êng-chîⁿ m̄-chai beh tâu-chu siáⁿ-mih. Bóe-á Pa-hoeh tio̍h kā chîⁿ khêng-khêng--ē lóng chóng 10 bān bí-kim, khai-sí hap-ko͘ tâu-chu sū-gia̍p. Khí-seng in mā sī teh chò bé kē bē koân ê sit-thâu. Āu--lâi chu-pún cheng-ka sek-ha̍p chit-chióng kau-e̍k ê kó͘-phiò jú lâi jú oh chhōe--tio̍h,  chiah kiâⁿ tùi in su-hū ê kè-ta̍t tâu-chu chit tiâu lō͘. Soán-te̍k bé chit keng kó͘-phiò kè-siàu ha̍p-lí, thé-chit hó, ū hoat-tián ê kong-si, jiân-āu tán i tōa-hàn, khah iâⁿ làng-sî-bô-làng-ji̍t bé-bē hia--ê m̄-chiâⁿ kong-si.
+
+Chit-ê chhău 15 tang ê sū-gia̍p, kā tâu-ji̍p ê pún-kim péng 20 pōe. Mā in-ūi án-ne Pa-hoeh piàn-chò pháng-chit kong-si Bo̍k-sài He-su̍h-ōe (Berkshire Hathway) ê thâu-ke. Che sī hiān-chú-sî kó͘-kè siōng koân ê Bí-kok kong-si. Nā-sī tùi Pa-hoeh ū hèng-chhù, ē-tàng khí bé 1 kó͘ BRK.B, chha-put-to 300 sin-tâi-phiò, chham-ka ta̍k-nî 5 goe̍h ê kó͘-tong hōe-gī. 3 kang ê kó͘-tong hōe-gī tio̍h pān tī teh O͘-má-hà, ū chin che chhù-bī ê oa̍h-tāng, phì-lūn-kóng hâm kó͘-tong chò-hóe cháu-sio-jiok, tâu-chu gâu-lâng ê káng-chō téng téng. Mā ē-sái khòaⁿ-tio̍h sin-bûn chiah ē chhut-hiān ê khì-gia̍p thâu-lâng koh ū siōng tiōng-iàu--ê, Pa-hoeh pún-lâng o͘h!

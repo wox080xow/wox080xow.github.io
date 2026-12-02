@@ -3,7 +3,10 @@ layout: post
 title:  "Kó͘-phiò Tāi-sian Pá-hoeh"
 tags: [jîn-bu̍t, tâu-chu, kó͘-phiò, Warren Buffett]
 ---
+> Rest in Peace, Warren Buffett.
+
 # Kó͘-phiò Tāi-sian Pá-hoeh
+
 Kin-á-ji̍t beh lâi siāu-kài 1 ê jîn-bu̍t. I sī sè-kài ū miâ tōa hó-gia̍h-lâng, jî-chhiáⁿ kan-na khò kó͘-phiò bé-bē tio̍h piàn-chò sè-kài tē-it-miâ ū-chîⁿ-lâng. I tio̍h sī kó͘-phiò tāi-sian O͘-lián Pa-hoeh (Warren Buffett). Tāi-ke khó-lêng kan-na chai-iáⁿ i ū-kàu hó-gia̍h, soah bô chheng-chhó i sī án-chóaⁿ piàn-chò chiah-nī ū-chîⁿ. 
 
 Pa-hoeh chhut-sin tī-teh Bí-kok ê O͘-má-hà (Omaha), chit-ê sió siâⁿ-chhī bô tī-teh sai-hōaⁿ, mā m̄ sī tī-teh tang-hōaⁿ, sī tī-teh Bí-kok tiong-sim, ê Nē-buh-lá-su̍h-khah (Nebraska). Nā-sī beh kóng i chū chhut-sì tio̍h iâⁿ--lâng ê só͘-chāi, he tio̍h sī in lāu-pē sī kó͘-phiò kau-e̍k-oân. M̄-koh in pá-pah teh 1930 nî-tāi, in-ūi chhìn-chhī (The Great Depression) bô thâu-lō͘. Pa-hoeh sè-hàn ê sî-chūn tio̍h tùi sò͘-jī hèng-chhih-chhih, tī teh in lāu-pē ê chu-pâng--ni̍h tha̍k chi̍t-kóa siong-gia̍p ê chheh, chhin-chhiūⁿ sī "Thàn-chîⁿ ê 100 Chióng Pō͘-sò͘" téng-téng. Koh khì sàng pò-chóa thàn lân-san--ê chò seng-lí, phí-lūn-kóng kā chîⁿ sa khì tiàm--ni̍h bé kè-siàu khah sio̍k ê khò͘-lah, chiah ka kōaⁿ khì pa̍t-ūi khí-kè lâi bē. I koh ē khì khioh lâng tàn-tiāu ê khò͘-lah kan-á-kòa lâi pí-kàu, tó chi̍t khoán ê khò͘-lah siau-lō͘ khah hó. Lâng kiò-sī i ài siu-chi̍p kan-á-kòa, khêng-si̍t chiâⁿ gâu chò seng-lí. 

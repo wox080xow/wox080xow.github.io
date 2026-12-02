@@ -22,7 +22,7 @@ Bûn-chiuⁿ góa teh 2023-nî 2--goe̍h oân-sêng. Chit-phiⁿ sī Tá-káu T�
 <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
   <img src="https://i.postimg.cc/ZK10SY68/Screenshot-2026-12-03-at-01-14-32-copy.png"
        alt="Hê-bí sian-siⁿ tàu kái-chèng"
-       style="width: 80%; max-width: 400px; height: auto; border-radius: 12px;">
+       style="width: 80%; height: auto; border-radius: 12px;">
 </div>
 
 Goán 1 ê pêng-iú chin hèng tâu-chu. O͘-lián Pá-hoeh kap i ê ti-kí Chhia-lí Bóng-goh (Charlie Munger), goán pêng-iú lia̍h in 2 ê chò ka-tī ê bô͘-hoān. Ū 1 pái i chio lâng tàu-tīn khì Bí-kok chham-ka kó͘-tong-hōe. Góa siūⁿ kóng ka-tī iáu m̄ bat khì Bí-kok chhit-thô, iā chin hòⁿ-kî Pá-hoeh chit ê gâu-lâng tàu-té teh pìⁿ-siáⁿ-báng. Tio̍h tah-èng tòe i poe khì Bí-kok. Siūⁿ bē kàu hit-kái kó͘-tong-hōe sī Bóng-goh siōng bóe 1 piàn chhut-se̍k. Kū-nî goán pêng-iú koh chio góa chò-hóe chham-ka 1 táu, bô pān-phoe hit-pái Pá-hoeh soan-pò͘ i beh thè-hiu, kong-si kau hō͘ i ê tô͘-tē lâi hōaⁿ. Sui-bóng kóng-khí tâu-chu góa iû-goân lióng-kong lióng-kong, m̄ koh ū thang hâm pêng-iú saⁿ-kap kiàn-chèng Pá-hoeh kiau Bóng-goh, góa ū-iáⁿ chin hó-jī-ūn!

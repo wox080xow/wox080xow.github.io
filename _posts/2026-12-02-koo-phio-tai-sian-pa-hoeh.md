@@ -18,5 +18,7 @@ Chit ê sū-gia̍p chha-put-to 15 tang, tio̍h kā pún-kim péng 20 pōe. Mā i
 
 # P.S.
 Bûn-chiuⁿ góa teh 2023-nî 2--goe̍h oân-sêng. Chit-phiⁿ sī Tá-káu Tâi-gí Khai-káng-siā Tâi-gí Pe̍h-ōe-jī Chìn-kai-pan siōng-bóe 1 táu ê siok-tê. To-siā Hê-bí sian-siⁿ tàu kái-chèng. Chit-má góa ū châi-tiāu ka-tī lia̍h-thâng--ah!
+![Hê-bí sian-siⁿ tàu kái-chèng](https://i.postimg.cc/ZK10SY68/Screenshot-2026-12-03-at-01-14-32-copy.png)
 
 Goán 1 ê pêng-iú chin hèng tâu-chu. O͘-lián Pá-hoeh kap i ê ti-kí Chhia-lí Bóng-goh (Charlie Munger), goán pêng-iú lia̍h in 2 ê chò ka-tī ê bô͘-hoān. Ū 1 pái i chio lâng tàu-tīn khì Bí-kok chham-ka kó͘-tong-hōe. Góa siūⁿ kóng ka-tī iáu m̄ bat khì Bí-kok chhit-thô, iā chin hòⁿ-kî Pá-hoeh chit ê gâu-lâng tàu-té teh pìⁿ-siáⁿ-báng. Tio̍h tah-èng tòe i poe khì Bí-kok. Siūⁿ bē kàu hit-kái kó͘-tong-hōe sī Bóng-goh siōng bóe 1 piàn chhut-se̍k. Kū-nî goán pêng-iú koh chio góa chò-hóe chham-ka 1 táu, bô pān-phoe hit-pái Pá-hoeh soan-pò͘ i beh thè-hiu, kong-si kau hō͘ i ê tô͘-tē lâi hōaⁿ. Sui-bóng kóng-khí tâu-chu góa iû-goân lióng-kong lióng-kong, m̄ koh ū thang hâm pêng-iú saⁿ-kap kiàn-chèng Pá-hoeh kiau Bóng-goh, góa ū-iáⁿ chin hó-jī-ūn!
+![2023 Berkshire Hathway](https://i.postimg.cc/3RHwDttB/IMG-0578.avif) ![2025 Berkshire Hathway](https://i.postimg.cc/fLhb088v/IMG-9028.avif)
